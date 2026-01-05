@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYP Impermeabilizadores</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>BYP</h1>
+                <p>Impermeabilizadores</p>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="active" onclick="navigate('inicio')">Inicio</a></li>
+                <li><a href="#servicios" onclick="navigate('servicios')">Servicios</a></li>
+                <li><a href="#proyectos" onclick="navigate('proyectos')">Proyectos</a></li>
+                <li><a href="#acerca" onclick="navigate('acerca')">Acerca de</a></li>
+                <li><a href="#contacto" onclick="navigate('contacto')">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  
+    <section id="inicio" class="page">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Construyendo<br>un futuro firme</h2>
+                <p>Honestos y confiables</p>
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="navigate('proyectos')">Ver proyectos</button>
+                    <button class="btn btn-secondary" onclick="navigate('contacto')">Contáctanos</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="padding: 80px 2rem; max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                <div>
+                    <h2 style="font-size: 2.5rem; color: #5b6fad; margin-bottom: 1rem;">BYP impermeabilizadores</h2>
+                    <div style="width: 80px; height: 3px; background: #5b6fad; margin-bottom: 2rem;"></div>
+                    <p style="line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                        En BYP Impermeabilizadores s.a.s ayudamos a los edificios a mantener sus fachadas en óptimas condiciones.
+                    </p>
+                    <p style="line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                        BRINDAMOS SERVICIOS ESPECIALIZADOS DE CONSTRUCCIÓN, EL MANTENIMIENTO Y LA IMPERMEABILIZACIÓN, CON UN PERSONAL DEBIDAMENTE SELECCIONADO Y CAPACITADO PARA BRINDAR UN SERVICIO CON DESEMPEÑO PROFESIONAL, SIEMPRE ORIENTADOS AL MEJORAMIENTO CONTINUO, BRINDÁNDOLES A NUESTROS CLIENTES Y COLABORADORES UN AMBIENTE DE TRABAJO AGRADABLE.
+                    </p>
+                    <p style="line-height: 1.8; color: #555;">
+                        Garantizando seguridad, estética y durabilidad en cada proyecto.
+                    </p>
+                </div>
+                <img src="imagenes/edificio.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+
+        <div style="padding: 80px 2rem; background: #f9f9f9;">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                    <div>
+                        <p style="color: #666; margin-bottom: 0.5rem;">Quiénes somos</p>
+                        <h2 style="font-size: 2.5rem; color: #ff5722; margin-bottom: 2rem;">Acerca de la empresa</h2>
+                        <p style="line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                            Con más de 16 años de experiencia en el sector de la construcción, en BYP Impermeabilizadores nos especializamos en el mantenimiento e impermeabilización de fachadas para proyectos comerciales, residenciales e industriales.
+                        </p>
+                        <p style="line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                            Nuestro trabajo está enfocado en la protección y embellecimiento de las edificaciones, prolongando su vida útil y garantizando seguridad, estética y durabilidad en cada proyecto.
+                        </p>
+                        <div style="margin-top: 3rem;">
+                            <h2 style="font-size: 3rem; color: #333; margin-bottom: 0.5rem;">2008</h2>
+                            <div style="width: 60px; height: 2px; background: #333; margin-bottom: 1rem;"></div>
+                            <p style="color: #666; margin-bottom: 1rem;">Año de creación</p>
+                            <p style="color: #333; font-weight: 500;">Fredy Fabian Benavides Avila</p> 
+                            <button class="btn btn-primary" style="margin-top: 2rem;">Leer más</button>
+                        </div>
+                    </div>
+                    <img src="imagenes/TrabajadoresBYP.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+
+        <div style="padding: 80px 2rem; max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: left; margin-bottom: 3rem;">
+                <p style="color: #666; margin-bottom: 0.5rem;">Nuestros servicios</p>
+                <h2 style="font-size: 2.5rem; color: #0066cc; margin-bottom: 1rem;">Contamos los servicios para<br>cubrir tus necesidades</h2>
+            </div>
+            <div style="text-align: right; margin-bottom: 3rem;">
+                <button class="btn btn-primary" onclick="navigate('servicios')">Leer más</button>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>Obras civiles</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Impermeabilización de fachadas</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Acabados</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Mantos</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💧</div>
+                    <h3>Solución de goteras</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🪟</div>
+                    <h3>Sellado de ventanería</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💦</div>
+                    <h3>Solución de humedades</h3>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏙️</div>
+                    <h3>Estucos y Enchapes</h3>
+                </div>
+            </div>
+            <img src="imagenes/Muro.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </section>
+
+
+    <section id="servicios" class="page hidden">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 style="margin-bottom: 1.5rem; font-size: 4rem; font-weight: normal; color: #333;">Nuestros servicios</h1>
+                <h4 style="font-size: 3rem; color: #0066cc; margin-bottom: 1rem;">Contamos los servicios para cubrir tus necesidades</h4>
+
+            </div>
+        </div>
+
+        <div style="padding: 80px 2rem; max-width: 1200px; margin: 0 auto;">
+            <!-- Impermeabilización de fachadas -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                           <div style="width: 60px; height: 60px; background: #e3f2fd; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🏢</span>
+                        </div>
+                        <div style="width: 60px; height: 60px; background: #e3f2fd; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">💧</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Impermeabilización de fachadas</h3>
+                    <p style="line-height: 1.8; color: #555;">Protege tus inmuebles contra la humedad, filtraciones y el desgaste natural del tiempo. Nuestros sistemas de impermeabilización están diseñados para ofrecer una protección duradera y eficiente, adaptándose a diferentes tipos de superficies y necesidades. Utilizamos materiales de alta calidad y técnicas especializadas que garantizan resultados confiables, alargando la vida útil de tus fachadas y manteniendo su apariencia en óptimas condiciones.</p>
+                </div>
+                <div>
+                   <img src="imagenes/Impermabilizacion.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+            </div>
+
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+                <div>
+                    <img src="imagenes/Acabados.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🎨</span>
+                        </div>
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🧱</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Acabados</h3>
+                    <p style="line-height: 1.8; color: #555;">Sabemos que los detalles marcan la diferencia. Por eso ofrecemos un servicio especializado en acabados que realza la apariencia de tus espacios. Nos ocupamos de muros, recubrimientos y superficies para lograr un resultado limpio, artístico y de alta calidad. Nuestro objetivo es que cada proyecto refleje tu estilo y se mantenga en excelentes condiciones con el paso del tiempo, brindando un equilibrio perfecto entre funcionalidad y diseño.</p>
+                </div>
+            </div>
+
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: #e3f2fd; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🏗️</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Obras civiles</h3>
+                    <p style="line-height: 1.8; color: #555;">Realizamos trabajos de obra civil con precisión, compromiso y altos estándares de seguridad. Nos encargamos desde reparaciones puntuales hasta adecuaciones generales en espacios residenciales, comerciales e industriales. Nuestro equipo de profesionales combina experiencia y conocimiento técnico para desarrollar proyectos sólidos, funcionales y adaptados a las necesidades de cada cliente, siempre asegurando la calidad en cada detalle.</p>
+                </div>
+               <div>
+                    <img src="imagenes/ObrasCiviles.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+            </div>
+        
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-top: 6rem; margin-bottom: 4rem;">
+                <div>
+                    <img src="imagenes/Manto.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🌀</span>
+                        </div>
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🏠</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Instalación de mantos impermeables</h3>
+                    <p style="line-height: 1.8; color: #555;">Brindamos soluciones con mantos asfálticos y membranas especializadas para techos y superficies expuestas. Este servicio asegura una impermeabilización de larga duración que previene filtraciones y protege tus espacios de la humedad.</p>
+                </div>
+            </div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                           <div style="width: 60px; height: 60px; background: #e3f2fd; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🔧</span>
+                        </div>
+                        <div style="width: 60px; height: 60px; background: #e3f2fd; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">💧</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Solución de goteras</h3>
+                    <p style="line-height: 1.8; color: #555;">Eliminamos filtraciones y goteras de manera efectiva, evitando daños estructurales y problemas de humedad en interiores. Nuestro equipo identifica el origen del problema y aplica la mejor solución para cada caso, asegurando un resultado rápido, duradero y garantizado.</p>
+                </div>
+                <div>
+                   <img src="imagenes/Gotera.png" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+            </div>
+
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+                <div>
+                    <img src="imagenes/Ventaneria.jpeg" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🪟</span>
+                        </div>
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🪛</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Sellado de ventanería</h3>
+                    <p style="line-height: 1.8; color: #555;">Garantizamos un cierre hermético y duradero en tus ventanales mediante la aplicación de selladores de alta calidad. Este servicio evita filtraciones de agua, aire y polvo, mejorando la eficiencia energética y el acabado estético de tus espacios.</p>
+                </div>
+            </div>
+
+           
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: #e3f2fd; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">💦</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Solución de humedades</h3>
+                    <p style="line-height: 1.8; color: #555;">Detectamos y corregimos problemas de humedad en muros, techos y estructuras mediante tratamientos especializados. Nuestros sistemas garantizan la eliminación de filtraciones y previenen futuros daños, manteniendo tus espacios secos, saludables y en óptimas condiciones.</p>
+                </div>
+               <div>
+                    <img src="imagenes/Humedades.png" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+            </div>
+        
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-top: 6rem; margin-bottom: 4rem;">
+                <div>
+                    <img src="imagenes/Enchape.png" alt="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+                <div>
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🏙️</span>
+                        </div>
+                        <div style="width: 60px; height: 60px; background: #ffe0e0; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 2rem;">🖌️</span>
+                        </div>
+                    </div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: #333;">Estucos y Enchapes</h3>
+                    <p style="line-height: 1.8; color: #555;">Realizamos la estética y durabilidad de tus espacios con acabados de alta calidad. Aplicamos estucos, enchapes y recubrimientos decorativos que aportan textura, color y protección, garantizando un resultado uniforme, elegante y resistente al paso del tiempo.</p>
+                </div>
+            </div>
+        
+    </section>
+
+    
+    <section id="proyectos" class="page hidden">
+        <div class="hero">
+            <div class="hero-content">
+<h1 style="margin-bottom: 1.5rem; font-size: 4rem; font-weight: normal; color: #333;">Nuestros proyectos</h1>                
+<h3 style="font-size: 3rem; color: #ff5722; margin-bottom: 1rem;">Transformando espacios, creando resultados</h3>
+                <p style="color: #333; font-size: 1.5rem;">Cada proyecto refleja nuestro compromiso con la excelencia y la innovación</p>
+            </div>
+        </div>
+
+        <div style="padding: 80px 2rem; max-width: 1200px; margin: 0 auto;">
+            <!-- Proyecto 1 -->
+            <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: start; margin-bottom: 5rem; padding: 2rem; background: #f8f9fa; border-radius: 12px;">
+                <div style="width: 100%; height: 450px; background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%); border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden;">
+                    <img src="imagenes/Caobos del Norte.png" 
+             style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div style="padding: 1rem 0;">
+                    <div style="display: inline-block; background: #ff5722; color: white; padding: 0.5rem 1.5rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1.5rem;">Mantenimiento e impermeabilización de fachadas</div>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: #1a1a1a;">Conjunto Caobos del Norte</h3>
+                    <p style="line-height: 1.8; color: #555; margin-bottom: 1rem;">Proyecto integral de mantenimiento e impermeabilización de fachada en edificio de 5 pisos. Aplicamos sistemas de última generación para protección contra humedad y filtraciones, garantizando durabilidad.</p>
+                    <div style="display: flex; gap: 2rem; margin-top: 1.5rem;">
+                        <div>
+                            <p style="font-weight: bold; color: #ff5722; font-size: 1.5rem;">7.000m²</p>
+                            <p style="font-size: 0.9rem; color: #666;">Área trabajada</p>
+                        </div>
+                        <div>
+                            <p style="font-weight: bold; color: #ff5722; font-size: 1.5rem;">4 meses</p>
+                            <p style="font-size: 0.9rem; color: #666;">Duración</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 1.5rem; font-style: italic; color: #777; font-size: 0.95rem;">📍 Ubicación: CALLE 147 # 7B-37 Bogotá, Colombia</p>
+                </div>
+            </div>
+
+            <!-- Proyecto 2 -->
+            <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: start; margin-bottom: 5rem; padding: 2rem; background: #f8f9fa; border-radius: 12px;">
+                <div style="padding: 1rem 0;">
+                    <div style="display: inline-block; background: #5b6fad; color: white; padding: 0.5rem 1.5rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1.5rem;">Mantenimiento general de fachadas</div>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: #1a1a1a;">Conjunto Villa Imperial PH</h3>
+                    <p style="line-height: 1.8; color: #555; margin-bottom: 1rem;">Mantenimiento general de fachada, ventanas y barandas. Se realizaron labores de limpieza, sellado y restauración para conservar la estética del edificio y proteger las superficies expuestas al desgaste y la intemperie en conjunto de 12 pisos.</p>
+                    <div style="display: flex; gap: 2rem; margin-top: 1.5rem;">
+                        <div>
+                            <p style="font-weight: bold; color: #5b6fad; font-size: 1.5rem;">10.800m²</p>
+                            <p style="font-size: 0.9rem; color: #666;">Área trabajada</p>
+                        </div>
+                        <div>
+                            <p style="font-weight: bold; color: #5b6fad; font-size: 1.5rem;">6 meses</p>
+                            <p style="font-size: 0.9rem; color: #666;">Duración</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 1.5rem; font-style: italic; color: #777; font-size: 0.95rem;">📍 Ubicación: CARRERA 103B # 52-51 Bogotá, Cundinamarca</p>
+                </div>
+                <div style="width: 100%; height: 450px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden;">
+                    <img src="imagenes/Villa Imperial.png" 
+             style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+
+            
+<div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: start; margin-bottom: 5rem; padding: 2rem; background: #f8f9fa; border-radius: 12px;">
+    
+    <div style="width: 100%; height: 450px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden;">
+        <img src="imagenes/Plaza 54.png" 
+             style="width: 100%; height: 100%; object-fit: cover;">
+    </div>
+
+    <div style="padding: 1rem 0;">
+        <div style="display: inline-block; background: #00bcd4; color: white; padding: 0.5rem 1.5rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1.5rem;">Mantenimiento de fachadas y cubiertas</div>
+        <h3 style="font-size: 2rem; margin-bottom: 1rem; color: #1a1a1a;">Conjunto Torre Plaza 54</h3>
+        <p style="line-height: 1.8; color: #555; margin-bottom: 1rem;">Mantenimiento general de fachada, ventanería, barandas y cubierta en edificio de 12 pisos. Se optimizó el estado exterior del inmueble mediante limpieza técnica, renovación de sellos y atención preventiva en la cubierta, mejorando su funcionalidad y aspecto estético.</p>
+
+        <div style="display: flex; gap: 2rem; margin-top: 1.5rem;">
+            <div>
+                <p style="font-weight: bold; color: #00bcd4; font-size: 1.5rem;">6.000m²</p>
+                <p style="font-size: 0.9rem; color: #666;">Área trabajada</p>
+            </div>
+            <div>
+                <p style="font-weight: bold; color: #00bcd4; font-size: 1.5rem;">4 meses</p>
+                <p style="font-size: 0.9rem; color: #666;">Duración</p>
+            </div>
+        </div>
+
+        <p style="margin-top: 1.5rem; font-style: italic; color: #777; font-size: 0.95rem;">📍 Ubicación: Cl 54 #10-66 Bogotá, Cundinamarca</p>
+    </div>
+</div>
+
+
+            
+            <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: start; padding: 2rem; background: #f8f9fa; border-radius: 12px;">
+                <div style="padding: 1rem 0;">
+                    <div style="display: inline-block; background: #ffc107; color: #333; padding: 0.5rem 1.5rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1.5rem;">Mantenimiento de fachada</div>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: #1a1a1a;">Conjunto Santa Ana Canton Norte</h3>
+                    <p style="line-height: 1.8; color: #555; margin-bottom: 1rem;">Mantenimiento general de fachadas, ventanería y barandas en conjunto residencial compuesto por 10 torres de 8 pisos. Se realizaron labores de limpieza, sellado y restauración de superficies, garantizando la protección estructural y una apariencia renovada en las torres trabajadas.</p>
+                    <div style="display: flex; gap: 2rem; margin-top: 1.5rem;">
+                        <div>
+                            <p style="font-weight: bold; color: #ffc107; font-size: 1.5rem;">14.000m²</p>
+                            <p style="font-size: 0.9rem; color: #666;">Área trabajada</p>
+                        </div>
+                        <div>
+                            <p style="font-weight: bold; color: #ffc107; font-size: 1.5rem;">10 meses</p>
+                            <p style="font-size: 0.9rem; color: #666;">Duración</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 1.5rem; font-style: italic; color: #777; font-size: 0.95rem;">📍 Ubicación: Cl. 107a #7A-81 Bogotá, Cundinamarca</p>
+                </div>
+                <div style="width: 100%; height: 450px; background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%); border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden;">
+                    <img src="imagenes/Santa Ana.png" 
+             style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="acerca" class="page hidden">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Acerca de nosotros</h2>
+                <p style="color: #ff5722; font-size: 1.8rem; font-weight: bold;">Transformamos espacios, protegemos estructuras</p>
+            </div>
+        </div>
+
+        <div class="about-section">
+    <div class="about-grid">
+        <div class="about-content">
+            <h3>Nuestro compromiso</h3>
+            <div class="about-text">
+                <h4>Relaciones</h4>
+                <p>Fomentamos relaciones sólidas y duraderas con nuestros clientes, proveedores y colaboradores, basadas en la confianza, el compromiso y la transparencia. Nos aseguramos de comprender las necesidades de cada proyecto para ofrecer soluciones personalizadas que garanticen resultados de alta calidad.</p>
+            </div>
+            <div class="about-text">
+                <h4>Experiencia</h4>
+                <p>Contamos con un equipo especializado con amplia trayectoria. Nuestra experiencia nos permite abordar proyectos de diferentes magnitudes con técnicas modernas, materiales de primera calidad y procesos eficientes que aseguran la protección y durabilidad de las estructuras.</p>
+            </div>
+            <div class="about-text">
+                <h4>Responsabilidad</h4>
+                <p>Asumimos cada proyecto con un alto sentido de responsabilidad, priorizando la seguridad, la puntualidad y el respeto por el entorno. Trabajamos bajo estrictos estándares de calidad y normas de seguridad industrial, garantizando un servicio confiable y sostenible que protege tanto a las edificaciones como a las personas.</p>
+            </div>
+        </div>
+
+        <div style="width: 100%; height: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden;">
+            <img src="imagenes/NuestroCompromiso.png" 
+                 style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+    </div>
+</div>
+
+
+        <div class="mission">
+            <div class="mission-grid">
+                <div>
+                    <h2>Nuestra misión</h2>
+                    <h3>Transformar, Proteger, Preservar</h3>
+                    <p>Nuestra misión es brindar soluciones integrales de mantenimiento, restauración y renovación de fachadas, ofreciendo un servicio profesional que combina excelencia técnica, altos estándares de seguridad y un enfoque estético que valoriza cada estructura. Trabajamos comprometidos con prolongar la vida útil de los edificios, mejorando su funcionalidad y apariencia, y aportando así a la conservación del entorno urbano. Nos enfocamos en el bienestar de las personas, generando espacios seguros, sostenibles y visualmente armoniosos.</p>
+                </div>
+                <div style="width: 100%; height: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); overflow: hidden;">
+            <img src="imagenes/Mision.png" 
+                 style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+        </div>
+        
+    </section>
+
+
+<section id="contacto" class="page hidden">
+    <div class="hero">
+        <div class="hero-content">
+            <h2>Contáctanos</h2>
+            <p style="color: #ff5722; font-size: 1.5rem;">Para consultas o preguntas</p>
+            <p>Por favor usa el formulario o llámanos al +57 305 2632133</p>
+        </div>
+    </div>
+
+    <div class="contact">
+        <div class="contact-content">
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form onsubmit="sendToWhatsApp(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Apellido</label>
+                                <input type="text" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Asunto</label>
+                                <input type="text">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Déjanos un mensaje...</label>
+                            <textarea></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">¡Gracias por tu mensaje!</p>
+                    </form>
+                </div>
+                <div class="contact-image">
+                    <iframe 
+                        src="https://www.google.com/maps?q=Cra+109+%23152c+-+67,+Bogotá,+Colombia&output=embed"
+                        width="100%"
+                        height="100%"
+                        style="border:0; border-radius: 12px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>BYP</h3>
+            <p>Impermeabilizadores</p>
+            <p style="margin-top: 1rem;">Cra 109 #152c - 67</p>
+            <p>+57 3052632133</p>
+            <p>+57 3193144309</p>
+            <p>bypimpermeabilizadores@hotmail.com</p>
+        </div>
+        <div class="footer-section">
+            <h3>Redes</h3>
+            <div class="social-links">
+                <a href="https://www.facebook.com/tu_pagina" target="_blank" class="social-icon">f</a>
+                <a href="mailto:bypimpermeabilizadores@hotmail.com" class="social-icon">@</a>
+                <a href="https://wa.me/573052632133" target="_blank" class="social-icon">W</a>
+                <a href="tel:+57 3052632133" class="social-icon">📞</a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <button class="contact-btn-footer" onclick="navigate('contacto')">Contáctanos</button>
+        </div>
+    </div>
+</footer>
+
+
+<script>
+function sendToWhatsApp(event) {
+    event.preventDefault(); 
+
+
+    const form = event.target;
+    const inputs = form.querySelectorAll("input");
+    const textarea = form.querySelector("textarea");
+
+    const nombre = inputs[0].value.trim();
+    const apellido = inputs[1].value.trim();
+    const email = inputs[2].value.trim();
+    const asunto = inputs[3].value.trim();
+    const mensaje = textarea.value.trim();
+
+   
+    if (!nombre || !apellido || !email) {
+        alert("Por favor completa al menos tu nombre, apellido y correo electrónico.");
+        return;
+    }
+
+   
+    const texto = encodeURIComponent(
+        `Hola, soy ${nombre} ${apellido}.\n📧 Email: ${email}\n📝 Asunto: ${asunto}\n💬 Mensaje: ${mensaje}`
+    );
+
+    
+    const numero = "573052632133"; 
+
+    
+    window.open(`https://wa.me/${numero}?text=${texto}`, "_blank");
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
